@@ -1,0 +1,35 @@
+.source-sans-3-regular-400{
+    font-family: 'Source Sans Pro', sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.the-main{
+    font-family: Source-sans-3-regular-400 sans-serif;
+    display: flex;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+.main-content {
+    flex-grow: 1;
+    min-width: 0;
+    transition: all 0.3s ease;
+    overflow: auto;
+}
+
+::-webkit-scrollbar{
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-thumb{
+    background-color: #888;
+    border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover{
+    background-color: #555;
+}   
+::-webkit-scrollbar-track{
+    background-color: #f1f1f1;
+}
